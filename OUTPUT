@@ -1,0 +1,4 @@
+Different salts: True
+Different hashes: True
+Correct value: True
+Wrong value: False
